@@ -15,67 +15,80 @@ navLinks.addEventListener('click', (e) => { navLinks.classList.remove("open");
 
 const scrollRevealOption = {
     origin:"bottom",
-    distance:"20px",
+    distance:"50px",
     duration: 1000,
    
 };
-scrollRevealOption().reveal('.header-image img',{
+scrollReveal().reveal('.header-image img',{
     ...scrollRevealOption,
     origin:"right",
 
 });
-scrollRevealOption().reveal('.header-content h1',{
+scrollReveal().reveal('.header-content h1',{
     ...scrollRevealOption,
     delay: 500,
 
 });
-scrollRevealOption().reveal('.header-content h2',{
+scrollReveal().reveal('.header-content h2',{
     ...scrollRevealOption,
     delay: 1000,
 
 });
-scrollRevealOption().reveal('.header-content p',{
+scrollReveal().reveal('.header-content p',{
     ...scrollRevealOption,
     delay: 1500,
 
 });
-scrollRevealOption().reveal('.header-btn', {
+scrollReveal().reveal('.header-btn', {
     ...scrollRevealOption,
     delay: 2000,
 
 });
 
-scrollRevealOption().reveal('.about-image img',{
+scrollReveal().reveal('.about-image img',{
     ...scrollRevealOption,
     origin: left,
 
 });
-scrollRevealOption().reveal('.about-content .section-header',{
+scrollReveal().reveal('.about-content .section-header',{
     ...scrollRevealOption,
     delay: 500,
 
 });
-scrollRevealOption().reveal('.about-content p',{
+scrollReveal().reveal('.about-content p',{
     ...scrollRevealOption,
     delay: 1000,
 
 });
-scrollRevealOption().reveal('.about-btn',{
+scrollReveal().reveal('.about-btn',{
     ...scrollRevealOption,
     delay: 500,
 
 });
-scrollRevealOption().reveal('.service-card', {
+scrollReveal().reveal('.service-card', {
     ...scrollRevealOption,
-  duration:1000,
-  interval:500,
+  duration: 1000,
+  interval: 500,
 });
 
-scrollRevealOption().reveal('.facility-content .section-header',{
+scrollReveal().reveal(".facility-content .section-header",{
     ...scrollRevealOption,
 
 });
-scrollRevealOption().reveal(".facility-content p",{
+scrollReveal().reveal(".facility-content p",{
     ...scrollRevealOption,
-    delay:500,
+    delay: 500,
+})
+scrollReveal().reveal(".mentor-card",{
+    ...scrollRevealOption,
+    interval: 500,
+})
+
+scrollReveal().reveal(".banner-content h2",{
+    ...scrollRevealOption,
+
+});
+scrollReveal().reveal(".banner-content p",{
+    ...scrollRevealOption,
+    delay: 500,
 })
