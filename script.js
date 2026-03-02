@@ -26,43 +26,43 @@ scrollRevealOption().reveal('.header-image img',{
 });
 scrollRevealOption().reveal('.header-content h1',{
     ...scrollRevealOption,
-    delay:"500",
+    delay: 500,
 
 });
 scrollRevealOption().reveal('.header-content h2',{
     ...scrollRevealOption,
-    delay:"1000",
+    delay: 1000,
 
 });
 scrollRevealOption().reveal('.header-content p',{
     ...scrollRevealOption,
-    delay:"1500",
+    delay: 1500,
 
 });
 scrollRevealOption().reveal('.header-btn', {
     ...scrollRevealOption,
-    delay:"2000",
+    delay: 2000,
 
 });
 
 scrollRevealOption().reveal('.about-image img',{
     ...scrollRevealOption,
-    origin:"left  ",
+    origin: left,
 
 });
 scrollRevealOption().reveal('.about-content .section-header',{
     ...scrollRevealOption,
-    delay:"500",
+    delay: 500,
 
 });
 scrollRevealOption().reveal('.about-content p',{
     ...scrollRevealOption,
-    delay:"1000",
+    delay: 1000,
 
 });
 scrollRevealOption().reveal('.about-btn',{
     ...scrollRevealOption,
-    delay:"1500",
+    delay: 500,
 
 });
 scrollRevealOption().reveal('.service-card', {
@@ -70,3 +70,12 @@ scrollRevealOption().reveal('.service-card', {
   duration:1000,
   interval:500,
 });
+
+scrollRevealOption().reveal('.facility-content .section-header',{
+    ...scrollRevealOption,
+
+});
+scrollRevealOption().reveal(".facility-content p",{
+    ...scrollRevealOption,
+    delay:500,
+})
